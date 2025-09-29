@@ -274,7 +274,7 @@ namespace msc {
                                               );
             val ret = val::object();
             if (status) {
-                ret.set("transcodedImage", dst);
+                ret.set("transcodedImage", dst, allow_raw_pointers());
             }
             return ret;
         }
@@ -359,7 +359,7 @@ namespace msc {
                                               );
             val ret = val::object();
             if (status) {
-                ret.set("transcodedImage", dst);
+                ret.set("transcodedImage", dst, allow_raw_pointers());
             }
             return ret;
         }
